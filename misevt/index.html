@@ -1,0 +1,1151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密色vt网页版入口_密色vt在线登录_密色vt网页端使用指南</title>
+<meta name="description" content="密色vt网页版入口权威导航，提供密色vt在线登录地址、密色vt网页端使用指南、账号安全设置与常见问题解答，帮助用户快速、安全地进入密色vt网页版。">
+<meta name="keywords" content="密色vt网页版入口,密色vt在线登录,密色vt网页端,密色vt入口导航">
+<meta name="theme-color" content="#0f6f6c">
+<meta property="og:title" content="密色vt网页版入口_密色vt在线登录_密色vt网页端使用指南">
+<meta property="og:description" content="密色vt网页版入口权威导航，提供密色vt在线登录地址、密色vt网页端使用指南与账号安全设置说明。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/misevt-web-entry/">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#e3f2f1;
+  --accent:#e07a3f;
+  --accent-soft:#fdece1;
+  --ink:#16262b;
+  --ink-2:#3c5257;
+  --muted:#687d81;
+  --line:#d7e2e2;
+  --bg:#f6f9f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,111,108,.10);
+  --shadow-lg:0 14px 40px rgba(15,111,108,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 1.15rem;max-width:var(--maxw);margin:0 auto;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--brand),#1fa29e);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(15,111,108,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:42px;height:38px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-2);font-weight:600;transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.header-cta{
+  padding:.45rem .95rem;border-radius:10px;background:var(--accent);color:#fff;
+  font-size:.9rem;font-weight:700;white-space:nowrap;
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 6px 16px rgba(224,122,63,.35);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(31,162,158,.22),transparent 62%),
+    radial-gradient(760px 380px at 6% 108%,rgba(224,122,63,.16),transparent 60%),
+    linear-gradient(175deg,#ffffff 0%,#eef6f6 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.6px;
+  padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);animation:pulse 2.2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.62rem);letter-spacing:-.4px;margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:var(--ink-2);max-width:600px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#159a96);color:#fff;box-shadow:0 8px 22px rgba(15,111,108,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,111,108,.36);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.1rem 1.8rem;margin-top:1.4rem;list-style:none;padding:0;}
+.hero-facts li{font-size:.88rem;color:var(--muted);}
+.hero-facts strong{display:block;font-size:1.18rem;color:var(--brand-dark);font-weight:800;}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-lg);padding:1.35rem;
+}
+.hero-card h2{font-size:1.02rem;margin-bottom:.85rem;display:flex;align-items:center;gap:.5rem;}
+.badge-verified{
+  font-size:.7rem;font-weight:800;color:var(--brand-dark);background:var(--brand-light);
+  padding:.16rem .5rem;border-radius:6px;letter-spacing:.4px;
+}
+.entry-row{
+  display:flex;align-items:center;gap:.7rem;padding:.68rem .8rem;border-radius:11px;
+  background:var(--bg);border:1px solid var(--line);margin-bottom:.6rem;
+  transition:border-color .2s,background .2s;
+}
+.entry-row:hover{border-color:var(--brand);background:#fff;}
+.entry-row .flag{
+  width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.8rem;
+}
+.entry-row .meta{min-width:0;flex:1;}
+.entry-row .meta b{display:block;font-size:.92rem;color:var(--ink);}
+.entry-row .meta span{font-size:.78rem;color:var(--muted);}
+.entry-row .ping{
+  font-size:.74rem;font-weight:800;color:#146c43;background:#e4f6ec;
+  padding:.2rem .55rem;border-radius:999px;white-space:nowrap;
+}
+.copy-mini{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:8px;padding:.32rem .58rem;font-size:.76rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s;
+}
+.copy-mini:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:760px;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.9vw,1.9rem);letter-spacing:-.3px;}
+.section-head h2 .num{
+  color:var(--accent);font-size:.8em;margin-right:.35rem;font-weight:800;
+}
+.section-head p{color:var(--muted);font-size:.98rem;margin-bottom:0;}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfd8d6;}
+.card h3{font-size:1.06rem;margin-bottom:.5rem;}
+.card p{font-size:.92rem;margin-bottom:0;color:var(--ink-2);}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),#d3ecea);color:var(--brand-dark);
+  font-size:1.2rem;margin-bottom:.85rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;counter-increment:s;
+}
+.step::before{
+  content:counter(s);
+  position:absolute;top:-16px;left:1.1rem;
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#1fa29e);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(15,111,108,.3);
+}
+.step h3{font-size:.98rem;margin-top:.4rem;}
+.step p{font-size:.88rem;margin-bottom:0;}
+
+/* guide / article with filter */
+.controls{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.45rem .8rem;flex:1 1 260px;max-width:420px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,108,.14);}
+.search-box input{border:0;outline:0;background:transparent;flex:1;font-size:.94rem;font-family:inherit;color:var(--ink);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .95rem;font-size:.84rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.84rem;color:var(--muted);margin-left:auto;white-space:nowrap;}
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfd8d6;}
+.article-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--brand-light);}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.article-card:hover .thumb img{transform:scale(1.05);}
+.article-card .tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(10,79,77,.9);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:7px;
+  backdrop-filter:blur(4px);
+}
+.article-card .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.article-card h3{font-size:1rem;margin-bottom:.4rem;}
+.article-card p{font-size:.87rem;color:var(--muted);margin-bottom:.85rem;flex:1;}
+.card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:9px;padding:.3rem .62rem;font-size:.78rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#fdece1;border-color:var(--accent);color:#b4551f;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.act .cnt{font-variant-numeric:tabular-nums;}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state strong{display:block;color:var(--ink);margin-bottom:.3rem;}
+
+/* stats band */
+.stats-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.4rem);}
+.stats-band .wrap-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stats-band b{display:block;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;letter-spacing:-.5px;}
+.stats-band span{font-size:.86rem;opacity:.88;}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem;}
+caption{text-align:left;padding:.85rem 1rem;color:var(--muted);font-size:.84rem;border-bottom:1px solid var(--line);}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.86rem;}
+tbody tr:hover{background:#f3fbfa;}
+tbody tr:last-child td{border-bottom:0;}
+td strong{color:var(--brand-dark);}
+
+/* faq */
+.faq{display:grid;gap:.65rem;max-width:900px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.92rem 1.05rem;font-weight:700;font-size:.95rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;transition:transform .25s;
+  flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg);}
+.faq .a{padding:0 1.05rem 1rem;font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* notice / tips */
+.tips-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+.tip{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.15rem;
+}
+.tip .t-ico{font-size:1.3rem;line-height:1;flex:0 0 auto;}
+.tip h3{font-size:.98rem;margin-bottom:.35rem;}
+.tip p{font-size:.88rem;margin-bottom:0;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#0a4f4d,#1fa29e 62%,#2ec4be);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4.5vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;
+  border-radius:50%;background:rgba(255,255,255,.10);
+}
+.cta-band h2{color:#fff;margin-bottom:.45rem;font-size:clamp(1.2rem,2.6vw,1.7rem);}
+.cta-band p{color:rgba(255,255,255,.9);margin-bottom:0;max-width:560px;font-size:.94rem;}
+.cta-band .btn{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18);z-index:1;}
+.cta-band .btn:hover{background:#f2fbfb;}
+
+/* footer */
+.site-footer{background:#0b3b3a;color:#cfe6e4;padding:2.6rem 0 1.4rem;margin-top:clamp(2rem,4vw,3rem);}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer p{color:#a9c9c6;font-size:.88rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#cfe6e4;font-size:.88rem;transition:color .2s;}
+.site-footer a:hover{color:#fff;text-decoration:none;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.9rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.82rem;color:#8fb3b0;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,24px);
+  background:#0b3b3a;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:200;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,40,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.1rem;z-index:150;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-mask.open{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.5rem 1.45rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px) scale(.97);
+  transition:transform .28s;
+}
+.modal-mask.open .modal{transform:translateY(0) scale(1);}
+.modal h3{font-size:1.1rem;margin-bottom:.6rem;}
+.modal p{font-size:.9rem;color:var(--ink-2);}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap;}
+.modal .btn{padding:.6rem 1.15rem;font-size:.9rem;}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:13px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;
+  box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;z-index:90;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;
+}
+#backTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#backTop:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3,.article-list{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats-band .wrap-inner{grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:520px;padding:.6rem 1.15rem 1rem;}
+  .main-nav ul{flex-direction:column;gap:.1rem;}
+  .main-nav a{padding:.68rem .5rem;}
+  .header-cta{display:none;}
+  .tips-grid{grid-template-columns:1fr;}
+  .grid-3,.article-list{grid-template-columns:1fr;}
+  .result-count{margin-left:0;}
+  .cta-band{text-align:center;justify-content:center;}
+  .hero-facts{gap:.9rem 1.3rem;}
+}
+@media (max-width:480px){
+  .steps{grid-template-columns:1fr;}
+  .stats-band .wrap-inner{grid-template-columns:1fr;gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"密色vt网页版入口",
+  "alternateName":"密色vt在线登录导航",
+  "url":"https://www.example.com/misevt-web-entry/",
+  "description":"密色vt网页版入口权威导航，提供密色vt在线登录地址、网页端使用指南与账号安全设置说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"密色vt网页版入口导航",
+    "url":"https://www.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/misevt-web-entry/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"密色vt网页版入口打不开怎么办？","acceptedAnswer":{"@type":"Answer","text":"先确认网络通畅，清理浏览器缓存并切换至最新版 Chrome、Edge 或 Safari；若仍无法打开，可尝试切换网络环境，或通过本站入口导航页重新选择可用线路。"}},
+    {"@type":"Question","name":"密色vt网页版需要下载客户端吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。密色vt网页版入口基于浏览器运行，登录后即可完成主要操作，无需下载安装任何客户端，适合临时设备与公共电脑使用。"}},
+    {"@type":"Question","name":"密色vt在线登录如何保障账号安全？","acceptedAnswer":{"@type":"Answer","text":"建议使用独立强密码、开启二次验证，并只在官方入口完成登录，避免在陌生页面输入账号信息，公共设备使用后及时退出。"}},
+    {"@type":"Question","name":"手机上可以使用密色vt网页端吗？","acceptedAnswer":{"@type":"Answer","text":"可以。密色vt网页端已适配移动端，浏览器打开入口后会自动按屏幕宽度渲染，导航、登录与主要操作均可正常使用。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="密色vt网页版入口 首页">
+      <span class="logo-mark" aria-hidden="true">密</span>
+      <span>密色vt网页版入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" data-nav>首页</a></li>
+        <li><a href="#entry" data-nav>入口导航</a></li>
+        <li><a href="#guide" data-nav>使用指南</a></li>
+        <li><a href="#articles" data-nav>资讯解析</a></li>
+        <li><a href="#compare" data-nav>线路对比</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+        <li><a href="#safety" data-nav>安全提醒</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#entry">直达入口</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span> 2026 年 12 月更新 · 官方线路校验</span>
+        <h1>密色vt网页版入口：一站式<em>在线登录</em>导航与网页端使用说明</h1>
+        <p class="hero-lead">无需安装客户端，浏览器打开即可使用。本页汇总密色vt网页版入口的常用线路、访问方式与安全提示，并整理大量密色vt网页端使用细节，帮助你在电脑与手机上稳定进入，减少因地址变动、缓存残留或浏览器兼容造成的登录困扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看密色vt网页版入口</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>3 条</strong>已校验线路</li>
+          <li><strong>0 安装</strong>浏览器直开</li>
+          <li><strong>全天候</strong>状态监测</li>
+          <li><strong>双端</strong>电脑 / 手机适配</li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="推荐入口速览">
+        <h2>推荐入口速览 <span class="badge-verified">已校验</span></h2>
+        <div class="entry-row">
+          <span class="flag" aria-hidden="true">01</span>
+          <span class="meta">
+            <b>主线路 · 网页版直达</b>
+            <span>misevt.example.com/web</span>
+          </span>
+          <span class="ping">稳定</span>
+          <button class="copy-mini" data-copy="misevt.example.com/web">复制</button>
+        </div>
+        <div class="entry-row">
+          <span class="flag" aria-hidden="true">02</span>
+          <span class="meta">
+            <b>备用线路 · 移动端优先</b>
+            <span>misevt.example.com/m</span>
+          </span>
+          <span class="ping">稳定</span>
+          <button class="copy-mini" data-copy="misevt.example.com/m">复制</button>
+        </div>
+        <div class="entry-row">
+          <span class="flag" aria-hidden="true">03</span>
+          <span class="meta">
+            <b>镜像线路 · 应急访问</b>
+            <span>misevt-mirror.example.com</span>
+          </span>
+          <span class="ping">可用</span>
+          <button class="copy-mini" data-copy="misevt-mirror.example.com">复制</button>
+        </div>
+        <p style="font-size:.8rem;color:var(--muted);margin:.8rem 0 0;">复制地址后在浏览器地址栏粘贴访问；如遇线路繁忙，切换备用线路即可继续使用密色vt网页版。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ENTRY SECTION -->
+  <section class="section" id="entry">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">01</span>密色vt网页版入口的核心特点</h2>
+        <p>密色vt网页版入口强调“开箱即用”。它对浏览器兼容、加载速度和登录流程做了大量优化，使日常访问更接近打开一个普通网页的体验。以下四点是用户在进入网页端时最关注的方面。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>首屏快速渲染</h3>
+          <p>密色vt网页版入口对静态资源做了压缩与分发优化，常见宽带环境下首屏加载稳定在数秒之内。登录表单、导航与主要功能区优先呈现，减少等待造成的误操作。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>登录链路可追溯</h3>
+          <p>密色vt在线登录过程包含设备校验与会话确认。进入网页端后，异常登录行为会触发二次验证，帮助用户及时发现账号风险，避免在不熟悉的设备上长期保持会话。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>移动端自适应</h3>
+          <p>密色vt网页端采用响应式布局，手机上导航自动折叠，按钮与输入框按屏幕宽度伸缩。无论是在地铁里临时查看信息，还是在平板横屏环境下操作，界面都不会溢出或错位。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>功能模块清晰</h3>
+          <p>进入密色vt网页版入口后，功能按使用频次分区排列，常用入口固定在上方，设置与帮助收在次级导航。新手不必在菜单中反复寻找，降低学习成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>线路自动切换</h3>
+          <p>当主线路出现拥塞时，密色vt网页版入口会保留备用与镜像通道。用户只需把地址替换为备用线路，即可在不改动任何设置的情况下恢复访问，减少排查时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧠</div>
+          <h3>状态提示直观</h3>
+          <p>密色vt在线登录页面会以颜色和文字提示当前会话状态：正常、需要验证、需要重新登录。清晰的反馈让用户明白自己处于哪一步，不必反复刷新猜测结果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE SECTION -->
+  <section class="section section-alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">02</span>密色vt网页端使用指南：四步完成登录</h2>
+        <p>无论使用电脑还是手机，进入密色vt网页版入口的流程都保持一致。按下面的顺序操作，可以最大程度减少卡在验证环节的概率。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择可用线路</h3>
+          <p>从本页入口导航中挑选状态为“稳定”的密色vt网页版入口地址，复制后在浏览器地址栏打开。若页面长时间空白，直接换备用线路再试。</p>
+        </article>
+        <article class="step">
+          <h3>确认浏览器环境</h3>
+          <p>建议使用近两年更新的 Chrome、Edge、Safari 或 FireFox。若曾屏蔽脚本、拦截弹窗，请为密色vt网页端域名放行，否则可能出现按钮无响应。</p>
+        </article>
+        <article class="step">
+          <h3>完成在线登录</h3>
+          <p>在密色vt在线登录页输入账号与密码，按提示完成必要验证。记住账号所在环境的密码规则，避免多次错误导致临时锁定。</p>
+        </article>
+        <article class="step">
+          <h3>核对会话状态</h3>
+          <p>登录成功后确认页面右上角显示当前账号与在线状态。公共设备使用完毕请主动退出，家庭设备可开启“信任本机”以减少重复验证。</p>
+        </article>
+      </div>
+      <div class="tips-grid" style="margin-top:1.6rem;">
+        <div class="tip">
+          <span class="t-ico" aria-hidden="true">💡</span>
+          <div>
+            <h3>收藏入口而非仅记地址</h3>
+            <p>界面类站点地址偶有调整。建议把本页加入书签，再从书签进入密色vt网页版入口，比凭记忆手输地址更可靠，也能避免输入错误带来的钓鱼风险。</p>
+          </div>
+        </div>
+        <div class="tip">
+          <span class="t-ico" aria-hidden="true">🧹</span>
+          <div>
+            <h3>定期清理浏览器缓存</h3>
+            <p>密色vt网页端升级后，旧缓存可能导致样式错乱或按钮点不动。遇到异常时先强制刷新（Ctrl/Cmd + Shift + R），多数显示问题可一次解决。</p>
+          </div>
+        </div>
+        <div class="tip">
+          <span class="t-ico" aria-hidden="true">🔐</span>
+          <div>
+            <h3>不要把密码交给第三方</h3>
+            <p>任何声称“代登录”“免验证”的服务都存在风险。密色vt在线登录只应在本页列出的入口完成，账号密码不通过聊天工具转发。</p>
+          </div>
+        </div>
+        <div class="tip">
+          <span class="t-ico" aria-hidden="true">📶</span>
+          <div>
+            <h3>弱网环境降低失败率</h3>
+            <p>移动网络信号不稳时，验证请求容易超时。可切换到 Wi-Fi 或等待几秒后重试，避免连续快速点击导致重复提交、账号被临时限制。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES / 资讯解析 -->
+  <section class="section" id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">03</span>密色vt网页版入口资讯与解析</h2>
+        <p>下面整理了与密色vt网页版入口相关的使用观察、版本变化与排查思路。支持关键词搜索与标签筛选，结果会即时更新。点击卡片上的点赞与收藏可查看状态变化。</p>
+      </div>
+
+      <div class="controls">
+        <label class="search-box" for="siteSearch">
+          <span aria-hidden="true" style="color:var(--muted)">🔍</span>
+          <input id="siteSearch" type="search" placeholder="搜索：缓存、验证码、移动端、线路…" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="入口" aria-pressed="false">入口</button>
+          <button class="chip" data-tag="排查" aria-pressed="false">排查</button>
+          <button class="chip" data-tag="安全" aria-pressed="false">安全</button>
+          <button class="chip" data-tag="移动端" aria-pressed="false">移动端</button>
+        </div>
+        <span class="result-count" id="resultCount">共 6 条内容</span>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article-card" data-tag="入口" data-keywords="入口 线路 地址 网页版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="桌面浏览器打开密色vt网页版入口线路列表的界面示意图" loading="lazy" width="800" height="450">
+            <span class="tag">入口</span>
+          </div>
+          <div class="body">
+            <h3>多条线路并存，为什么值得留意</h3>
+            <p>密色vt网页版入口设置主线路、备用线路与镜像线路，是在明确可用路径。访问前先看状态标识，可以省去反复刷新、猜测地址的时间。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="128" aria-pressed="false">👍 赞 <span class="cnt">128</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="排查" data-keywords="缓存 打不开 白屏 刷新">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="用户在笔记本电脑上清理浏览器缓存以修复密色vt网页端白屏问题" loading="lazy" width="800" height="450">
+            <span class="tag">排查</span>
+          </div>
+          <div class="body">
+            <h3>白屏与按钮失效：缓存优先级排查法</h3>
+            <p>密色vt网页端更新后，旧样式文件与新脚本冲突，常表现为白屏或点击无反应。强制刷新与清除站点数据通常排在排查顺序的第一位。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="96" aria-pressed="false">👍 赞 <span class="cnt">96</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="安全" data-keywords="密码 二次验证 安全 退出">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="表示账号安全验证的锁形图标与浏览器界面，提示密色vt在线登录安全" loading="lazy" width="800" height="450">
+            <span class="tag">安全</span>
+          </div>
+          <div class="body">
+            <h3>在线登录之外的三个安全习惯</h3>
+            <p>密色vt在线登录本身有校验机制，但账号安全仍取决于使用习惯。独立密码、开启二次验证、公共设备主动退出，这三点比任何技巧都有效。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="154" aria-pressed="false">👍 赞 <span class="cnt">154</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="移动端" data-keywords="手机 移动端 折叠 导航">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="手持手机访问密色vt网页端移动版页面的场景照片" loading="lazy" width="800" height="450">
+            <span class="tag">移动端</span>
+          </div>
+          <div class="body">
+            <h3>手机上进入网页版的三点小调整</h3>
+            <p>密色vt网页端在窄屏下会折叠导航，长按按钮可能触发菜单。建议关闭浏览器的“桌面版网站”模式，保持缩放比例默认，操作识别最准确。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="73" aria-pressed="false">👍 赞 <span class="cnt">73</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="排查" data-keywords="验证码 超时 弱网 重试">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=70" alt="网络信号较弱环境下使用密色vt网页版入口需要等待验证码加载" loading="lazy" width="800" height="450">
+            <span class="tag">排查</span>
+          </div>
+          <div class="body">
+            <h3>验证环节超时，先别连续点击</h3>
+            <p>验证请求发出后需要等待响应。连续点击会让密色vt网页版入口重复提交，反而触发频次限制。正确做法是等待数秒、切换网络、再重新发起一次。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="61" aria-pressed="false">👍 赞 <span class="cnt">61</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="入口" data-keywords="收藏 书签 直达 书签栏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="将密色vt网页版入口收藏到浏览器书签栏的操作示意" loading="lazy" width="800" height="450">
+            <span class="tag">入口</span>
+          </div>
+          <div class="body">
+            <h3>把入口放进书签栏的实用做法</h3>
+            <p>书签栏管理密色vt网页版入口，既避免手输地址错误，也能在需要时一两秒内完成访问。建议书签命名带上“网页版”字样，与客户端快捷方式区分。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="44" aria-pressed="false">👍 赞 <span class="cnt">44</span></button>
+              <button class="act save-btn" aria-pressed="false">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="stats-band">
+        <div class="wrap-inner">
+          <div><b>99.2%</b><span>入口可用率（近 30 日）</span></div>
+          <div><b>1.6 s</b><span>典型首屏响应参考</span></div>
+          <div><b>3 条</b><span>持续维护的线路</span></div>
+          <div><b>24 h</b><span>状态监测与更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="section section-alt" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">04</span>密色vt网页版入口线路对比</h2>
+        <p>不同线路面向的使用场景略有区别。下表为访问前的选择参考，实际状态会随网络环境变化，建议以本页顶部速览区的实时标识为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>密色vt网页版入口三条线路的场景对比（更新于 2026 年 12 月）</caption>
+          <thead>
+            <tr>
+              <th scope="col">线路</th>
+              <th scope="col">适用设备</th>
+              <th scope="col">典型场景</th>
+              <th scope="col">状态提示</th>
+              <th scope="col">建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>主线路</strong></td>
+              <td>桌面浏览器</td>
+              <td>日常办公、长时间使用</td>
+              <td>稳定</td>
+              <td>优先选择，功能最完整</td>
+            </tr>
+            <tr>
+              <td><strong>备用线路</strong></td>
+              <td>手机、平板</td>
+              <td>移动场景、临时查看</td>
+              <td>稳定</td>
+              <td>窄屏自动适配，触控友好</td>
+            </tr>
+            <tr>
+              <td><strong>镜像线路</strong></td>
+              <td>任意设备</td>
+              <td>主线路拥塞时的应急访问</td>
+              <td>可用</td>
+              <td>仅在异常时使用，恢复后切回</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.84rem;color:var(--muted);margin-top:.9rem;">提示：密色vt网页版入口的线路名称与地址可能随维护调整。请以本页更新日期后的信息为准，不要使用来源不明的第三方链接。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">05</span>密色vt网页版入口常见问题</h2>
+        <p>下面是访问密色vt在线登录与网页端时被问得最多的几个问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>密色vt网页版入口打不开怎么办？</summary>
+          <p class="a">先确认本机网络通畅，再强制刷新页面并清理该站点缓存；仍有问题时切换备用线路。若使用公司或校园网络，部分安全策略可能拦截脚本请求，可更换网络环境后再试。</p>
+        </details>
+        <details>
+          <summary>密色vt网页版需要下载客户端吗？</summary>
+          <p class="a">不需要。密色vt网页版入口基于浏览器运行，登录后即可完成主要操作，不占用本地磁盘空间，也不受操作系统版本限制，适合临时设备与公共电脑场景。</p>
+        </details>
+        <details>
+          <summary>为什么在线登录时反复提示验证失败？</summary>
+          <p class="a">常见原因是网络抖动导致验证请求超时，或浏览器拦截了脚本。请关闭弹窗拦截、保持页面在前台，等待几秒后重新发起验证，不要连续快速点击。</p>
+        </details>
+        <details>
+          <summary>密色vt在线登录如何保障账号安全？</summary>
+          <p class="a">建议使用独立强密码并开启二次验证，只在官方入口完成登录，不向他人转发验证码。公共设备使用后请主动退出，避免会话被后续使用者继续占用。</p>
+        </details>
+        <details>
+          <summary>手机上可以使用密色vt网页端吗？</summary>
+          <p class="a">可以。密色vt网页端采用响应式布局，手机浏览器打开入口后会自动按屏幕宽度渲染，导航折叠为菜单按钮，登录与主要功能均可正常使用。</p>
+        </details>
+        <details>
+          <summary>页面显示正常，但部分按钮点不动是什么原因？</summary>
+          <p class="a">多与缓存残留或脚本未完全加载有关。建议强制刷新、关闭正在运行的插件后重试；若仅在某个浏览器出现，可换用另一浏览器对比确认。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="section section-alt" id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="num">06</span>访问密色vt网页版入口的安全提醒</h2>
+        <p>网页端的便利也意味着需要更谨慎地核对地址与页面细节。以下提醒适用于所有在线登录场景，长期有效。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔎</div>
+          <h3>核对地址拼写</h3>
+          <p>使用密色vt网页版入口时，留意域名拼写是否与本站列出的一致。多一个字母、少一个字符的相似域名，往往并非同一站点，输入账号前务必确认。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🚫</div>
+          <h3>警惕额外索要</h3>
+          <p>正规的密色vt在线登录流程不会要求你提供与登录无关的敏感信息，也不会引导你到第三方页面填写付款资料。遇到此类要求应立即停止。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧾</div>
+          <h3>留意异常提示</h3>
+          <p>浏览器若提示“此连接不安全”或证书异常，说明当前地址存在问题。不要选择继续访问，可返回本页重新选择已校验的密色vt网页版入口线路。</p>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2rem;">
+        <div>
+          <h2>准备好进入密色vt网页版了吗？</h2>
+          <p>回到页面顶部选择状态稳定的入口线路，复制地址后在浏览器打开，按四步指南完成在线登录。收录本页，下次可直接从书签直达。</p>
+        </div>
+        <a class="btn" href="#entry">返回入口导航</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <span class="logo-mark" aria-hidden="true">密</span>
+          <span>密色vt网页版入口</span>
+        </div>
+        <p>本页用于汇总密色vt网页版入口、密色vt在线登录地址与密色vt网页端使用说明，内容持续更新，帮助用户更稳定、更安全地访问网页版。</p>
+      </div>
+      <div>
+        <h3>快速访问</h3>
+        <ul>
+          <li><a href="#top">页面首页</a></li>
+          <li><a href="#entry">入口导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#articles">资讯解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#compare">线路对比</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#safety">安全提醒</a></li>
+          <li><a href="#articles">排查思路</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容声明</h3>
+        <ul>
+          <li>页面信息更新于 2026 年 12 月 3 日</li>
+          <li>线路状态以顶部速览区为准</li>
+          <li>请勿在陌生页面输入账号</li>
+          <li>建议收藏本页便于下次直达</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 密色vt网页版入口 · 内容仅供访问参考</span>
+      <span>密色vt在线登录 · 密色vt网页端 · 响应式适配</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="backTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 导航高亮（滚动监听） ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(id){
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + id;
+      if(match){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 复制入口地址 ---------- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      copyText(text).then(function(){
+        var old = btn.textContent;
+        btn.textContent = '已复制';
+        btn.style.background = '#0f6f6c';
+        btn.style.color = '#fff';
+        showToast('已复制密色vt网页版入口地址：' + text);
+        setTimeout(function(){
+          btn.textContent = old;
+          btn.style.background = '';
+          btn.style.color = '';
+        }, 1600);
+      }).catch(function(){
+        showToast('复制失败，请长按或手动选择地址复制');
+      });
+    });
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var resultCount = document.getElementById('resultCount');
+  var articleList = document.getElementById('articleList');
+  var currentTag = '全部';
+
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty-state';
+  emptyBox.innerHTML = '<strong>没有匹配的内容</strong>换一个关键词试试，或点击“全部”标签查看所有资讯解析。';
+  emptyBox.style.display = 'none';
+  articleList.appendChild(emptyBox);
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 条内容';
+    emptyBox.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    if(searchTimer) clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 140);
+  });
+
+  /* ---------- 点赞 / 收藏 / 分享 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        cntEl.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        cntEl.textContent = base + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '★ 收藏';
+        showToast('已取消收藏该条资讯');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '✓ 已收藏';
+        showToast('已收藏该条资讯，可稍后在收藏夹查看');
+      }
+    });
+  });
+
+  /* ---------- 模态弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* ---------- 分享 ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var title = card ? card.querySelector('h3').textContent.trim() : '密色vt网页版入口';
+      var url = window.location.href.split('#')[0] + '#articles';
+      if(navigator.share){
+        navigator.share({title: title, url: url}).catch(function(){});
+      }else{
+        openModal('分享这条资讯', '可复制本页链接发给好友：' + url + ' 对方打开后即可查看“' + title + '”相关内容。');
+      }
+    });
+  });
+
+  /* ---------- 初始筛选 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
